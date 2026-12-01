@@ -10,7 +10,7 @@ kind: Kustomization
 helmCharts:
   - name: blog-chart
     repo: oci://695434033664.dkr.ecr.us-east-1.amazonaws.com
-    version: 0.4.0
+    version: 0.4.1
     releaseName: blog
     # Shared defaults first, this environment's overrides second. On a key both
     # files set, the later one wins.
