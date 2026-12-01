@@ -15,12 +15,6 @@ fetch:
 generate:
     nix run .#generate
 
-build:
-    npm run build
-
-test:
-    npm test
-
 plan-all:
     doppler run --name-transformer tf-var -- \
     terragrunt stack run --tf-path terraform --working-dir {{infraDir}} plan
